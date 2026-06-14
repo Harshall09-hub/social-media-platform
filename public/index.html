@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibe — Feel the Resonance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav id="navbar" class="navbar">
+    <div class="nav-inner">
+      <a href="#/feed" class="nav-brand">Vibe</a>
+      <div class="nav-links" id="navLinks">
+        <a href="#/feed" title="Feed"><i class="fas fa-home"></i></a>
+        <a href="#/explore" title="Explore"><i class="fas fa-compass"></i></a>
+        <a href="#/notifications" title="Notifications" id="navNotifications">
+          <i class="fas fa-bell"></i>
+          <span id="notifBadge" class="notif-badge hidden">0</span>
+        </a>
+        <a href="#/profile/me" id="navProfile" title="Profile"><i class="fas fa-user"></i></a>
+        <a href="#" id="navLogout" title="Logout"><i class="fas fa-sign-out-alt"></i></a>
+      </div>
+    </div>
+  </nav>
+
+  <div id="vibePulse" class="vibe-pulse hidden"></div>
+
+  <div id="mainContent" class="container"></div>
+  <div id="postModal" class="modal hidden"></div>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/pages/login.js"></script>
+  <script src="/js/pages/register.js"></script>
+  <script src="/js/pages/feed.js"></script>
+  <script src="/js/pages/explore.js"></script>
+  <script src="/js/pages/profile.js"></script>
+  <script src="/js/pages/notifications.js"></script>
+  <script src="/js/components/postCard.js"></script>
+  <script src="/js/components/postModal.js"></script>
+  <script src="/js/components/resonanceBar.js"></script>
+  <script src="/js/components/moodSelector.js"></script>
+  <script src="/js/components/vibePulse.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      App.init();
+    });
+  </script>
+</body>
+</html>
